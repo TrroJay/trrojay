@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/geek/tech/","dgEnableSearch":true,"dgShowToc":true,"created":"2026-07-20","updated":"2026-07-20"}
+{"dg-publish":true,"permalink":"/geek/tech/","dgEnableSearch":true,"dgShowToc":true,"created":"2026-07-20","updated":"[[2026-12-14]]"}
 ---
 
 # 1 Server
@@ -103,7 +103,9 @@ wget -O /home/user/my_app.zip https://example.com/file.zip
 # 安装 deb 软件包
 sudo apt install ./file.deb
 ```
-# 2 Regular Expression
+# 2 Code Picture
+[Carbon \| Create and share beautiful images of your source code](https://carbon.now.sh/)
+# 3 Regular Expression
 在 Linter 中使用以下正则表达式，将从外部复制的链接自动转换为 Markdown 链接格式。
 ```regex
 【(.*?)】\s*(https?://\S+)
@@ -116,12 +118,12 @@ sudo apt install ./file.deb
 ```text
 [$1]($2)
 ```
-# 3 
+# 4 Subscription
 - 在线订阅转换网站
 	- [ACL4SSR 在线订阅转换](https://acl4ssr-sub.github.io/)
-# 4 VS Code
-## 4.1 Setting
-### 4.1.1 Key Shortcut
+# 5 VS Code
+## 5.1 Setting
+### 5.1.1 Key Shortcut
 常用快捷键：
 ```text
 # 显示或隐藏侧边栏

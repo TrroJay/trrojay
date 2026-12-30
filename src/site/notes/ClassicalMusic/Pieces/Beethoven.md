@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/classical-music/pieces/beethoven/","dgEnableSearch":true,"dgShowToc":true,"created":"[[2026-07-19]]","updated":"[[2026-11-11]]"}
+{"dg-publish":true,"permalink":"/classical-music/pieces/beethoven/","dgEnableSearch":true,"dgShowToc":true,"created":"[[2026-07-19]]","updated":"[[2026-12-04]]"}
 ---
 
 # 1 Bagatelle
@@ -26,6 +26,8 @@ Barenboin & Ashkar
 Barenboin & Lang Lang
 	[【钢琴教学】巴伦博伊姆教你弹贝多芬钢琴奏鸣曲](https://www.bilibili.com/video/BV1cs411Z7r5/?p=4&share_source=copy_web&vd_source=2d5d054ab74f94c10a195a08b7a2a7d2)
 	[【Barenboim 贝多芬大师课｜自制中英字幕】热情奏鸣曲 Beethoven Appassionata Sonata Op. 57](https://www.bilibili.com/video/BV1ru411d7fu/?share_source=copy_web&vd_source=2d5d054ab74f94c10a195a08b7a2a7d2)
+Wang Shijun
+	[王识君老师讲解贝多芬奏鸣曲“热情” 第一乐章 （第一部分）](https://www.bilibili.com/video/BV16c411Z7GC/?share_source=copy_web&vd_source=2d5d054ab74f94c10a195a08b7a2a7d2)
 ### 2.2.2 录音
 Barenboin
 	[巴伦博伊姆《贝多芬：第二十三钢琴奏鸣曲“热情”》柏林现场](https://www.bilibili.com/video/BV1TLkmY4ETC/?share_source=copy_web&vd_source=2d5d054ab74f94c10a195a08b7a2a7d2)

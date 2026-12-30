@@ -1,24 +1,25 @@
 ---
-{"dg-publish":true,"permalink":"/self-help/astrology/resources/","dgEnableSearch":true,"dgShowToc":true,"created":"2026-10-26","updated":"[[2026-11-15]]"}
+{"dg-publish":true,"permalink":"/self-help/astrology/resources/","dgEnableSearch":true,"dgShowToc":true,"created":"2026-10-26","updated":"[[2026-11-30]]"}
 ---
 
 # 1 Tutorials
 粗糙的概念介绍教程，入入入门级
 	[怎么看懂自己的星盘：10 分钟轻松学会看星盘 - 知知星轨招生 ing 的文章 - 知乎](https://zhuanlan.zhihu.com/p/683937482)
 	[新手必看占星入门：行星星座和宫位的整合](https://www.bilibili.com/video/BV1JC4y1H7vi/?share_source=copy_web&vd_source=2d5d054ab74f94c10a195a08b7a2a7d2)
-
 # 2 Tools
 排盘网站
 	[宫神星网 Almuten.net - 古典占星图在线](https://almuten.net/)
 # 3 Books
-进化占星
-	斯蒂芬·弗里斯特： [xuanxue4/占星/内在的天空.pdf at master · apachecn/xuanxue4 · GitHub](https://github.com/apachecn/xuanxue4/blob/master/%E5%8D%A0%E6%98%9F/%E5%86%85%E5%9C%A8%E7%9A%84%E5%A4%A9%E7%A9%BA.pdf)
+Evolutionary Astrology
+	Steven Forrest: [xuanxue4/占星/内在的天空.pdf at master · apachecn/xuanxue4 · GitHub](https://github.com/apachecn/xuanxue4/blob/master/%E5%8D%A0%E6%98%9F/%E5%86%85%E5%9C%A8%E7%9A%84%E5%A4%A9%E7%A9%BA.pdf)
 # 4 Community
 [★星译社ATS★小组](https://www.douban.com/group/104169/?ref=sidebar)
 # 5 Master class
 ## 5.1 Talks
 Glenn Perry
 	[[Storage/ExternalFile/Glenn Perry Interview\|Glenn Perry Interview]]
+Steven Forrest
+	[[Storage/ExternalFile/Malefic Mars vs. my poor ears\|Malefic Mars vs. my poor ears]]
 
 ## 5.2 House
 现代心理占星

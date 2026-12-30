@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/classical-music/pieces/rachmaninoff/","dgEnableSearch":true,"dgShowToc":true}
+{"dg-publish":true,"permalink":"/classical-music/pieces/rachmaninoff/","dgEnableSearch":true,"dgShowToc":true,"created":"[[2026-07-20]]","updated":"[[2026-11-25]]"}
 ---
 
 # 1 Piano Concerto
@@ -29,3 +29,13 @@ Horowitz
 	all: [霍洛维茨—拉赫玛尼诺夫第三钢琴协奏曲录音全集 【The Collection of Horowitz】- 1](https://www.bilibili.com/video/BV1gg411x7oV/?p=8&share_source=copy_web&vd_source=2d5d054ab74f94c10a195a08b7a2a7d2)
 Wang Yujia
 	2019: [【钢琴】王羽佳拉赫玛尼诺夫第三钢琴协奏曲（2019）](https://www.bilibili.com/video/BV1VJ411V7LG/?share_source=copy_web&vd_source=2d5d054ab74f94c10a195a08b7a2a7d2)
+
+# 2 Piano Solo
+## 2.1 Prelude in G minor, Op. 23, No. 5
+### 2.1.1 Pieces
+Wang Yujia
+	[【钢琴】王羽佳弹奏拉赫玛尼诺夫 G 小调前奏 Op. 23, No. 5（柏林现场）](https://www.bilibili.com/video/BV1ft411x7kj/?share_source=copy_web&vd_source=2d5d054ab74f94c10a195a08b7a2a7d2) 
+## 2.2 Prelude in B-Min, Op. 32 No. 10
+## 2.3 Pieces
+Wang Yujia
+	[王羽佳拉赫玛尼诺夫 b 小调前奏曲 Op. 32 No. 10](https://www.bilibili.com/video/BV1pb411p7KT/?share_source=copy_web&vd_source=2d5d054ab74f94c10a195a08b7a2a7d2)
